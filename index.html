@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Инвестиционный кликер</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header class="header">
+            <h1>Инвестиционный кликер</h1>
+            <p>Станьте крупнейшим инвестором на Московской бирже!</p>
+        </header>
+
+        <div class="stats">
+            <p>Деньги: <span id="money">0.00</span> ₽</p>
+            <p>Общий капитал (деньги + акции): <span id="totalCapital">0.00</span> ₽</p>
+            <p>За клик: <span id="clickPower">1</span> ₽</p>
+            <p>Офлайн‑доход: <span id="offlineIncome">0.00</span> ₽/мин</p>
+            <p>Общий пассивный доход: <span id="totalPassiveIncome">0.00</span> ₽/день</p>
+        </div>
+
+        <div class="game-area">
+            <!-- Левая колонка — основной клик и улучшения -->
+            <div class="click-section">
+                <h2 class="section-title">Основной доход</h2>
+                <button id="clickButton">КЛИК!</button>
+                <div class="upgrades">
+                    <h3>Улучшения</h3>
+            <div class="upgrade-item">
+                <div class="upgrade-info">
+                    <strong>Сила клика +1</strong><br>
+            Стоимость: 50 ₽
+                </div>
+                <button class="buy-button" onclick="buyUpgrade('clickPower', 50, 1)">Купить</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Правая колонка — акции -->
+    <div class="stocks-section">
+        <h2 class="section-title">Рынок акций</h2>
+        <div id="stockList" class="stock-list">
+            <!-- Список акций будет сгенерирован скриптом -->
+        </div>
+    </div>
+</div>
+
+<div class="my-stocks-section">
+    <h2 class="section-title">Мои акции</h2>
+    <div id="myStockList" class="my-stock-list">
+        <!-- Мои акции будут сгенерированы скриптом -->
+    </div>
+</div>
+
+<div class="controls">
+    <button class="control-btn" onclick="resetGame()">Сбросить игру</button>
+    <button class="control-btn" onclick="saveGame()">Сохранить вручную</button>
+</div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
